@@ -1,0 +1,1 @@
+1. Bild möglichst orthogonal zum Werkzeugstück anfertigen
